@@ -1,6 +1,6 @@
 # Latest Metal Prices
 
-Collected at: 2026-11-28T11:15:47.895Z
+Collected at: 2026-11-29T11:23:37.979Z
 
 | City | Commodity | Price | Currency | Unit | Status | Market time | Source | Rise/Fall |
 | --- | --- | ---: | --- | --- | --- | --- | --- | --- |
