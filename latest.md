@@ -1,6 +1,6 @@
 # Latest Metal Prices
 
-Collected at: 2026-12-03T01:28:13.900Z
+Collected at: 2026-12-04T03:49:48.340Z
 
 | City | Commodity | Price | Currency | Unit | Status | Market time | Source | Rise/Fall |
 | --- | --- | ---: | --- | --- | --- | --- | --- | --- |
@@ -8,5 +8,5 @@ Collected at: 2026-12-03T01:28:13.900Z
 | Dandong | GOLD | N/A | USD | gram | error | N/A | Stooq XAU/USD spot fallback | N/A |
 | Shanghai | COPPER | N/A | USD | metric_ton | error | N/A | Stooq HG copper futures fallback | N/A |
 | Dandong | COPPER | N/A | USD | metric_ton | error | N/A | Stooq HG copper futures fallback | N/A |
-| Shanghai | WC | 124.02 | USD | kg | ok | N/A | SMM Tungsten Carbide Powder Price | fall (-0.21) |
-| Dandong | WC | 124.02 | USD | kg | ok | N/A | SMM Tungsten Carbide Powder Price | fall (-0.21) |
+| Shanghai | WC | 124.05 | USD | kg | ok | N/A | SMM Tungsten Carbide Powder Price | rise (+0.03) |
+| Dandong | WC | 124.05 | USD | kg | ok | N/A | SMM Tungsten Carbide Powder Price | rise (+0.03) |
